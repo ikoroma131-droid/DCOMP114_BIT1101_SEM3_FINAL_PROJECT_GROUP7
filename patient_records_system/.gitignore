@@ -1,0 +1,11 @@
+# Files Git should NOT upload to GitHub
+
+# Each member's own database password
+db_config.ini
+
+# Python's cache folder
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/

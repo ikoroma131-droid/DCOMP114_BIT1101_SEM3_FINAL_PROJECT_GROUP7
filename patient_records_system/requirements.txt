@@ -1,0 +1,2 @@
+PyQt6>=6.4
+psycopg2-binary>=2.9
